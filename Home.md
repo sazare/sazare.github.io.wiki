@@ -1,3 +1,3 @@
 
-*LogicBeing*
+* LogicBeing
 
